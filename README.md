@@ -75,4 +75,4 @@ See `progress.md` for a step-by-step log and `design-brief.md` for the design.
 
 ## Play more browser games
 
-Find this game and the rest of the collection at [Games to Procrastinate To](https://procrastinate.games/).
+[Play Circuit Runner](https://procrastinate.games/games/circuit-runner/) and browse the rest of the collection at [Games to Procrastinate To](https://procrastinate.games/).
