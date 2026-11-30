@@ -39,6 +39,10 @@ Scoring: 1 point per metre + 10 × multiplier per cell + 5 for clearing an obsta
 
 ## Deploy (Cloudflare Workers)
 
+Live: https://circuit-runner.procrastinate.games/
+
+Progress and settings start fresh at the new address. The previous address, https://pg-circuit-runner.register-c02.workers.dev/, still serves the same release and keeps the saves and settings made there. Save keys and formats and the Worker name are unchanged.
+
 The game is a static site served by a Cloudflare Worker with static assets (`wrangler.jsonc` → `dist/`).
 
 - **Automatic:** the repo is connected to Cloudflare **Workers Builds** — every push to `main` runs `npm run build` and `npx wrangler deploy`.
