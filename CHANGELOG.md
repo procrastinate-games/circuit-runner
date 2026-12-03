@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.4 — 2026-12-03
+
+- Prepares optional account sync: when you are signed in on procrastinate.games, your progress can be saved to your account and continued on another device (after you agree). Nothing changes when you play without an account.
+
 ## 1.0.3 — 2026-12-01
 
 - Correct the last-updated date to the last change of the game itself; gameplay is unchanged.
